@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="NopCommerce Suite" verbose="1">
+  <test name="API Tests">
+    <groups>
+      <run>
+        <include name="API"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.project.tests.ReqResApiTest"/>
+    </classes>
+  </test>
+
+  <test name="UI Tests">
+    <groups>
+      <run>
+        <include name="UI"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.project.tests.RegistrationTest"/>
+      <class name="com.project.tests.E2ECheckoutTest"/>
+    </classes>
+  </test>
+</suite>
